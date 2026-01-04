@@ -1,0 +1,41 @@
+.marquee{
+    background: #5FDEF4;
+    background: linear-gradient(90deg, white, black);
+    color: black;
+    font-size: 15px;
+    font-family: Poppins;
+    padding: 2px 0;
+    text-shadow: 0 0 10px black;
+    animation: marquee 15s linear infinite;
+
+    @keyframes marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+.header {
+    color: white;
+    text-shadow: 0 0 10px white;
+    font-size: 45px;
+    font-family: Poppins;
+    margin-left: 50px;  
+    margin-top: 20px;
+}
+
+.desc {
+  color: white;
+  text-shadow: 0 0 10px white;
+  margin-left: 50px;
+  margin-top: -50px;
+}
+
+.myimage {
+  float: right;
+  margin-top: -273px;
+  margin-right: -19px;
+}
